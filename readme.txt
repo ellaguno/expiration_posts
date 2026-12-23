@@ -1,6 +1,6 @@
 === Expiration Posts ===
 Contributors: Eduardo Llaguno
-Donate link:
+Donate link: https://buymeacoffee.com/ellaguno
 Tags: expiration, posts, draft, private, date
 Requires at least: 6.0
 Tested up to: 6.5
